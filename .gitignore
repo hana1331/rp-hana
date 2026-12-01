@@ -14,4 +14,5 @@
 *.out
 *.snm
 *.toc
+*.nav
 !slika.pdf
